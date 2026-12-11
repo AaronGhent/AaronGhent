@@ -16,8 +16,6 @@
 
 I build tools with small, engine-agnostic cores and thin adapters around them, so the hard parts stay testable and the edges stay replaceable. Lately that means camera systems for games; before that, web platforms, APIs, protobuf tooling and streaming infrastructure.
 
-Currently building **Glowreel**, an Android app. The source lands here soon.
-
 ## Featured
 
 ### Camera Lab
