@@ -6,6 +6,7 @@
 
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)](https://www.rust-lang.org/)
+[![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)](https://developer.android.com/)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://developer.mozilla.org/docs/Web/JavaScript)
 [![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)](https://go.dev/)
 [![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
@@ -14,6 +15,8 @@
 </div>
 
 I build tools with small, engine-agnostic cores and thin adapters around them, so the hard parts stay testable and the edges stay replaceable. Lately that means camera systems for games; before that, web platforms, APIs, protobuf tooling and streaming infrastructure.
+
+Currently building **Glowreel**, an Android app. The source lands here soon.
 
 ## Featured
 
@@ -36,6 +39,6 @@ A composable camera system with an engine-agnostic TypeScript core and adapters 
 
 <div align="center">
 
-<sub>Building in TypeScript, Rust, Go and Python</sub>
+<sub>Building in TypeScript, Rust, Go and Python · Shipping on Android</sub>
 
 </div>
