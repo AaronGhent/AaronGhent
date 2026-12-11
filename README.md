@@ -1,6 +1,6 @@
 <div align="center">
 
-![Aaron Ghent](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=180&section=header&text=Aaron%20Ghent&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38)
+# Aaron Ghent
 
 **Passionate about programming, and always building something.**
 
@@ -15,14 +15,6 @@
 </div>
 
 I build tools with small, engine-agnostic cores and thin adapters around them, so the hard parts stay testable and the edges stay replaceable. Lately that means camera systems for games; before that, web platforms, APIs, protobuf tooling and streaming infrastructure.
-
-## Toolbox
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=android,ts,js,rust,go,py,docker,ember&theme=dark&perline=8" alt="Android, TypeScript, JavaScript, Rust, Go, Python, Docker and Ember" />
-
-</div>
 
 ## Featured
 
