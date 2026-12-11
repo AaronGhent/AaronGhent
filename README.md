@@ -43,24 +43,6 @@ A composable camera system with an engine-agnostic TypeScript core and adapters 
 | [games-library-core](https://github.com/AaronGhent/games-library-core) / [ui](https://github.com/AaronGhent/games-library-ui) | Core API and web UI for a personal game library |
 | [alpine-icecast-kh](https://github.com/AaronGhent/alpine-icecast-kh) | Lightweight Docker image for the Karl Heyes branch of Icecast |
 
-## GitHub
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AaronGhent&theme=github_dark" alt="GitHub profile summary" />
-
-<img src="https://streak-stats.demolab.com?user=AaronGhent&theme=github-dark&hide_border=true" alt="GitHub contribution streak" />
-
-<img src="https://ghchart.rshah.org/3178C6/AaronGhent" alt="Contribution activity over the last year" />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AaronGhent/AaronGhent/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AaronGhent/AaronGhent/output/github-snake.svg" />
-  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/AaronGhent/AaronGhent/output/github-snake.svg" />
-</picture>
-
-</div>
-
 <div align="center">
 
 <sub>Building in TypeScript, Rust, Go and Python · Shipping on Android</sub>
