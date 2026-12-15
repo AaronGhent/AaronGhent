@@ -5,6 +5,7 @@
 **Passionate about programming, and always building something.**
 
 [![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)](https://developer.android.com/)
+[![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](https://openjdk.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)](https://www.rust-lang.org/)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://developer.mozilla.org/docs/Web/JavaScript)
@@ -12,11 +13,21 @@
 [![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)](https://www.docker.com/)
 
+[GitLab](https://gitlab.com/AaronGhent) · [Email](mailto:aaron@ghent.net.nz)
+
 </div>
 
-I build tools with small, engine-agnostic cores and thin adapters around them, so the hard parts stay testable and the edges stay replaceable. Lately that means camera systems for games; before that, web platforms, APIs, protobuf tooling and streaming infrastructure.
+I build tools with small, engine-agnostic cores and thin adapters around them, so the hard parts stay testable and the edges stay replaceable. Lately that means Android TV media apps and camera systems for games; before that, web platforms, APIs, protobuf tooling and streaming infrastructure.
 
 ## Featured
+
+### Glowreel
+
+[![Glowreel](https://raw.githubusercontent.com/AaronGhent/glowreel/master/docs/feature-graphic.png)](https://github.com/AaronGhent/glowreel)
+
+An Android TV screensaver that plays your own videos, GIFs and images with a clock, plus a full-screen viewer and an optional live wallpaper. Offline by design: no network, no cloud, no storage permission, and four bundled starter clips.
+
+[Download APK](https://github.com/AaronGhent/glowreel/releases/latest/download/glowreel.apk) · [Source](https://github.com/AaronGhent/glowreel)
 
 ### Camera Lab
 
@@ -37,6 +48,6 @@ A composable camera system with an engine-agnostic TypeScript core and adapters 
 
 <div align="center">
 
-<sub>Building in TypeScript, Rust, Go and Python · Shipping on Android</sub>
+<sub>Building in TypeScript, Rust, Go, Java and Python · Shipping on Android</sub>
 
 </div>
